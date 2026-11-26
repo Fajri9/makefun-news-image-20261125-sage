@@ -1,0 +1,11 @@
+.cache/
+__pycache__/
+.venv/
+output/
+build.log
+BRIEF.md
+run.log
+run.out
+run_codex.sh
+SUBMISSION.md
+*.jsonl
